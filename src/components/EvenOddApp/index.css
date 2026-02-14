@@ -1,0 +1,41 @@
+/* Write your CSS here */
+.bg-container {
+  background-color: #ffffff;
+  background-size: cover;
+  height: 100vh;
+  padding: 20px;
+}
+.main-container {
+  background-image: linear-gradient(to bottom, #ff6e7f, #bfe9ff);
+  background-size: cover;
+  height: 70vh;
+  width: 50vw;
+  border-radius: 10px;
+  margin: 50px;
+  padding: 10px;
+}
+.heading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: #0f172a;
+}
+.desc {
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: #334155;
+}
+.button {
+  background-color: #ffffff;
+  height: 30px;
+  width: 120px;
+  border-radius: 10px;
+  border-width: 0px;
+  font-family: 'Roboto';
+  font-size: 18px;
+  color: #0f172a;
+}
+.desc-note {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: #334155;
+}
